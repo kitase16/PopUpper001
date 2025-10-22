@@ -209,7 +209,7 @@ BOOL TailCutter(WCHAR Buff[], UINT Len) {
 
     return TRUE;
 }
-
+ 
 
 BOOL ReadConfigFileTag(WCHAR CfgName[],WCHAR TagName[], WCHAR Buf[], UINT Size)//this function is a writable the grobal variables from a configuration file.
 {
